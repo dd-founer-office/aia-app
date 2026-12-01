@@ -20,12 +20,15 @@ import type { TestimonialContent } from "@/components/acts/ActTestimonial";
  * Siruganur, Trichy, on 30 November 2026, between 6:00 and 6:30 PM (the
  * children's prayer was at about 6:10). One page each for the Monthly Aram
  * contributors Rabia (dedicated in honour of Jalsa Restaurant) and Vinothkumar
- * (dedicated to his children Vetrivendhan and Keerthanya). The place is text
- * only, with no map pin, because children appear.
+ * (dedicated to his children Vetrivendhan and Keerthanya). The notes were given by the
+ * children on 23 November. The map pin is the trust's own.
  */
 const PARTNER = "Voice of Friend Trust";
 const PLACE = "Siruganur, Trichy";
 const IMG = "/mock/guides";
+// Pin dropped on Voice Trust in Google Maps (same trust as lib/voice-trust-content.ts).
+const LAT = 10.846804;
+const LNG = 78.699675;
 
 const SNAPSHOT: SnapshotContent = {
   dateLines: ["30 November", "Monday"],
@@ -36,50 +39,58 @@ const SNAPSHOT: SnapshotContent = {
   icon: "education",
 };
 
-// Most recent first, inside the 6:00 - 6:30 PM window on 30 November.
+// Most recent first. The guides and parcels were photographed on 30 November
+// (6:00 - 6:30 PM); the children's handwritten notes were given on 23 November
+// (5:00 - 5:25 PM).
 const PHOTOS: {
   file: string;
   title: string;
   narrative: string;
+  day: 23 | 30;
   at: [number, number, number];
 }[] = [
-  {
-    file: "p5.jpg",
-    title: "A Note From Class 7",
-    narrative: "A child's handwritten list for class 7-B Tamil.",
-    at: [18, 26, 52],
-  },
-  {
-    file: "p4.jpg",
-    title: "A Note From Class 8",
-    narrative: "A child's handwritten list for class 8-B: Tamil, Social and Maths.",
-    at: [18, 23, 18],
-  },
-  {
-    file: "p3.jpg",
-    title: "The Children's Own List",
-    narrative: "Handwritten counts for classes 9 and 6, Tamil medium.",
-    at: [18, 19, 40],
-  },
   {
     file: "p1.jpg",
     title: "Guides Ready for Every Class",
     narrative: "Loyola guides for classes 8 and 11, stacked and ready.",
+    day: 30,
     at: [18, 6, 41],
   },
   {
     file: "p2.jpg",
     title: "Bundled and Brought In",
     narrative: "Two parcels of guides, tied and ready to hand over.",
+    day: 30,
     at: [18, 3, 27],
+  },
+  {
+    file: "p5.jpg",
+    title: "A Note From Class 7",
+    narrative: "A child's handwritten list for class 7-B Tamil.",
+    day: 23,
+    at: [17, 23, 10],
+  },
+  {
+    file: "p4.jpg",
+    title: "A Note From Class 8",
+    narrative: "A child's handwritten list for class 8-B: Tamil, Social and Maths.",
+    day: 23,
+    at: [17, 14, 36],
+  },
+  {
+    file: "p3.jpg",
+    title: "The Children's Own List",
+    narrative: "Handwritten counts for classes 9 and 6, Tamil medium.",
+    day: 23,
+    at: [17, 6, 48],
   },
 ];
 
-function format([h, m, sec]: [number, number, number]) {
+function format(day: number, [h, m, sec]: [number, number, number]) {
   const mm = String(m).padStart(2, "0");
   const ss = String(sec).padStart(2, "0");
   return {
-    iso: `2026-11-30T${String(h).padStart(2, "0")}:${mm}:${ss}+05:30`,
+    iso: `2026-11-${day}T${String(h).padStart(2, "0")}:${mm}:${ss}+05:30`,
     short: `${h - 12}:${mm} PM`,
     full: `${h - 12}:${mm}:${ss} PM GMT+5:30`,
   };
@@ -87,7 +98,7 @@ function format([h, m, sec]: [number, number, number]) {
 
 function evidence(idPrefix: string, actId: string): EvidenceTraceItem[] {
   return PHOTOS.map((photo, index) => {
-    const t = format(photo.at);
+    const t = format(photo.day, photo.at);
     return {
       id: `${idPrefix}-evidence-${index + 1}`,
       actId,
@@ -96,23 +107,24 @@ function evidence(idPrefix: string, actId: string): EvidenceTraceItem[] {
       photoUrl: `${IMG}/${photo.file}`,
       momentTitle: photo.title,
       narrative: photo.narrative,
-      captureDate: "30 November 2026",
+      captureDate: `${photo.day} November 2026`,
       captureDateIso: t.iso,
       captureTime: t.short,
-      captureDateLong: "30 Nov 2026",
+      captureDateLong: `${photo.day} Nov 2026`,
       captureTimeWithOffset: t.full,
       capturedBy: "AiA Operations",
       landmark: PLACE,
-      gpsLat: 0,
-      gpsLng: 0,
+      gpsLat: LAT,
+      gpsLng: LNG,
       gpsAccuracyMeters: 0,
       approvedBy: "AiA Operations",
-      approvedDate: "30 November 2026",
-      // No lat/lng: the card shows the trust's place name only.
+      approvedDate: `${photo.day} November 2026`,
       trust: {
         kind: "map",
         verificationStatus: "verified",
         locationLabel: PLACE,
+        lat: LAT,
+        lng: LNG,
       },
     };
   });
