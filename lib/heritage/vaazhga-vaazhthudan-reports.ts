@@ -197,15 +197,15 @@ const REPORTS: Record<string, VaazhgaReport> = {
     },
     story: {
       reportHero: [
-        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her Pooram birthday.",
+        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her nakshatram birthday.",
         "A blessed pencil, placed at the Amman's feet, with blessed prasadam, will travel to Sharjah: a birthday wish, a prayer and your love, brought a little closer.",
       ],
       reportHeroShipped: [
-        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her Pooram birthday.",
+        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her nakshatram birthday.",
         "A blessed pencil, placed at the Amman's feet, with blessed prasadam, is on its way to Sharjah: a birthday wish, a prayer and your love, brought a little closer.",
       ],
       giftHero: [
-        "On your Pooram birthday, your first blessings were offered before Saraswathi Amman at Koothanur: a pencil placed at her feet, with blessed prasadam, travelling to you in Sharjah.",
+        "On your nakshatram birthday, your first blessings were offered before Saraswathi Amman at Koothanur: a pencil placed at her feet, with blessed prasadam, travelling to you in Sharjah.",
       ],
       parcel: "blessed pencil and prasadam",
     },
