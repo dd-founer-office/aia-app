@@ -160,7 +160,144 @@ const ARIHANT_SLUG = "arihant-9pq576mp";
 const ARIHANT_GIFT_SLUG = "arihant-xc5m7nit";
 const ARIHANT_DIR = `/heritage/reports/${ARIHANT_SLUG}`;
 
+const DHANYASRI_SLUG = "dhanyasri-6hx2vn4q";
+const DHANYASRI_GIFT_SLUG = "dhanyasri-m3k8wc5r";
+const DHANYASRI_DIR = `/heritage/reports/${DHANYASRI_SLUG}`;
+
 const REPORTS: Record<string, VaazhgaReport> = {
+  [DHANYASRI_SLUG]: {
+    slug: DHANYASRI_SLUG,
+    recipient: "Dhanyasri",
+    pronouns: { subject: "she", object: "her", possessive: "her" },
+    deity: "Maha Saraswathi Amman",
+    deityShort: "Saraswathi Amman",
+    deityTamil: "சரஸ்வதி அம்மனின்",
+    place: "Koothanur",
+    lampSrc: `${DHANYASRI_DIR}/plaque.jpg`,
+    initialPhotoIndex: 3,
+    gift: {
+      slug: DHANYASRI_GIFT_SLUG,
+      sender: "Preethi",
+      relation: "Amma",
+      birthday: "5 December",
+      star: "Pooram",
+      templeShort: "Koothanur",
+      tracker: { blessedOn: "2 December" },
+    },
+    tileRows: [
+      ["gopuram", "amman", "lamps", "logo", "brand", "offerings"],
+      ["flowers", "prasadam-lotus", "logo", "amman", "corner", "hall"],
+      ["brand", "logo", "signboard", "amman", "prasadam", "gate"],
+    ],
+    tileSrc: {
+      amman: `${DHANYASRI_DIR}/amman.jpg`,
+      brand: `${DHANYASRI_DIR}/card-brand.jpg`,
+      prasadam: `${DHANYASRI_DIR}/prasadam-tray.jpg`,
+      "prasadam-lotus": `${DHANYASRI_DIR}/prasadam-lotus.jpg`,
+    },
+    story: {
+      reportHero: [
+        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her nakshatram birthday.",
+        "A blessed pencil, placed at the Amman's feet, with blessed prasadam, will travel to Sharjah: a birthday wish, a prayer and your love, brought a little closer.",
+      ],
+      reportHeroShipped: [
+        "Dhanyasri turns three, and you wanted her first blessings from Saraswathi Amman, the mother of all learning, at Koothanur on her nakshatram birthday.",
+        "A blessed pencil, placed at the Amman's feet, with blessed prasadam, is on its way to Sharjah: a birthday wish, a prayer and your love, brought a little closer.",
+      ],
+      giftHero: [
+        "On your nakshatram birthday, your first blessings were offered before Saraswathi Amman at Koothanur: a pencil placed at her feet, with blessed prasadam, travelling to you in Sharjah.",
+      ],
+      parcel: "blessed pencil and prasadam",
+    },
+    photos: [
+      {
+        key: "gopuram",
+        src: `${DHANYASRI_DIR}/temple.jpg`,
+        heading: "The temple",
+        giftHeading: "Where your blessing was offered",
+        line: "Saraswathi Amman's temple at Koothanur, where Dhanyasri's name was offered.",
+        giftLine: "Saraswathi Amman's temple at Koothanur, where your name was offered.",
+      },
+      {
+        key: "gate",
+        src: `${DHANYASRI_DIR}/entrance.jpg`,
+        heading: "Through the temple gates",
+        giftHeading: "The entrance",
+        line: "Arulmigu Maha Saraswathi Amman Thirukoil, Koothanur.",
+      },
+      {
+        key: "signboard",
+        src: `${DHANYASRI_DIR}/board.jpg`,
+        heading: "The temple at Koothanur",
+        giftHeading: "Your temple at Koothanur",
+        line: "Arulmigu Maha Saraswathi Amman Thirukoil, in Thiruvarur district.",
+      },
+      {
+        key: "hall",
+        src: `${DHANYASRI_DIR}/plaque.jpg`,
+        heading: "Before Saraswathi Amman",
+        line: "The Amman, garlanded in marigold and rose, with lamps lit before her.",
+      },
+      {
+        key: "lamps",
+        src: `${DHANYASRI_DIR}/flame.jpg`,
+        heading: "A flame, lit in her name",
+        giftHeading: "A flame, lit in your name",
+        line: "Clay lamps, lit at the shrine.",
+      },
+      {
+        key: "flowers",
+        src: `${DHANYASRI_DIR}/lamps.jpg`,
+        heading: "Lamps before the Amman",
+        line: "Many lamps, lit by many hands.",
+      },
+      {
+        key: "corner",
+        src: `${DHANYASRI_DIR}/notice.jpg`,
+        heading: "The Medha Sooktha Vidya Homam",
+        giftHeading: "A temple of learning",
+        line: "The notice at the temple, where children are blessed for their studies.",
+      },
+      {
+        key: "sankalpam",
+        src: `${DHANYASRI_DIR}/card-written.jpg`,
+        wide: true,
+        heading: "Dhanyasri, remembered in prayer",
+        giftHeading: "Your name and star",
+        line: "Her name and star, written for the offering.",
+        giftLine: "Your name and star, written for the offering.",
+      },
+      {
+        key: "offerings",
+        src: `${DHANYASRI_DIR}/pen.jpg`,
+        heading: "The pencil, placed at the Amman's feet",
+        giftHeading: "Your pencil, at the Amman's feet",
+        line: "Blessed with an archanai, ready for its journey to Sharjah.",
+        giftLine: "Blessed with an archanai, ready to travel to you in Sharjah.",
+      },
+      {
+        key: "prasadam",
+        src: `${DHANYASRI_DIR}/prasadam-tray.jpg`,
+        heading: "The blessed prasadam",
+        giftHeading: "Your blessed prasadam",
+        line: "Coconut, bananas and flowers from the shrine, with the pencil.",
+        giftLine: "Coconut, bananas and flowers from the shrine, with your pencil.",
+      },
+      {
+        key: "prasadam-lotus",
+        src: `${DHANYASRI_DIR}/prasadam-lotus.jpg`,
+        heading: "An offering from the shrine",
+        line: "Coconut, a lotus and dry fruit, as they came from the temple.",
+      },
+      {
+        key: "prasadam-card",
+        src: `${DHANYASRI_DIR}/prasadam-card.jpg`,
+        heading: "The pencil, the card and the Amman",
+        giftHeading: "Your pencil, your card and the Amman",
+        line: "Gathered together in one basket.",
+      },
+    ],
+  },
   [ARIHANT_SLUG]: {
     slug: ARIHANT_SLUG,
     recipient: "Arihant",
