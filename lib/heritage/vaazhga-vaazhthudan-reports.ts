@@ -182,7 +182,14 @@ const REPORTS: Record<string, VaazhgaReport> = {
       birthday: "5 December",
       star: "Pooram",
       templeShort: "Koothanur",
-      tracker: { blessedOn: "2 December" },
+      tracker: {
+        blessedOn: "2 December",
+        packedOn: "3 December",
+        shippedOn: "3 December",
+        courier: "India Post",
+        courierRef: "LP992546443IN",
+        trackUrl: "https://t.17track.net/en#nums=LP992546443IN",
+      },
     },
     tileRows: [
       ["gopuram", "amman", "lamps", "logo", "brand", "offerings"],
