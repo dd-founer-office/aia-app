@@ -188,7 +188,7 @@ const REPORTS: Record<string, VaazhgaReport> = {
         shippedOn: "3 December",
         courier: "India Post",
         courierRef: "LP992546443IN",
-        trackUrl: "https://t.17track.net/en#nums=LP992546443IN",
+        trackUrl: "https://track.aftership.com/india-post/LP992546443IN",
       },
     },
     tileRows: [
@@ -328,7 +328,7 @@ const REPORTS: Record<string, VaazhgaReport> = {
         shippedOn: "18 November",
         courier: "India Post",
         courierRef: "LP989057697IN",
-        trackUrl: "https://t.17track.net/en#nums=LP989057697IN",
+        trackUrl: "https://track.aftership.com/india-post/LP989057697IN",
       },
     },
     tileRows: [
