@@ -9,14 +9,16 @@ import type { TestimonialContent } from "@/components/acts/ActTestimonial";
  * Karunai Illam (Sreenivasanallur, Kumbakonam) on 29 December 2026, shared
  * privately with Rabia, who gave it in honour of her sister, Rubeena Banu.
  * Written to her ("you"); the copy keeps the programme name out (only the
- * record's Source line names it). Place text only for now: the map pin comes
- * later.
+ * record's Source line names it). The map pin is the home's own.
  */
 export const KARUNAI_ACT_ID = "karunai-illam-lunch-dinner-291226";
 export const KARUNAI_PARTNER = "Annai Aravindar Karunai Illam";
 export const KARUNAI_PLACE = "Sreenivasanallur, Kumbakonam";
 
 const IMG = "/mock/karunai-illam";
+// Pin dropped on Annai Aravindar Karunai Illam in Google Maps.
+const LAT = 10.958894;
+const LNG = 79.421826;
 
 export const KARUNAI_HERO = {
   title: "Lunch and Dinner,\nGiven in a Sister's Name",
@@ -158,16 +160,17 @@ export const KARUNAI_EVIDENCE: EvidenceTraceItem[] = PHOTOS.map(
       captureTimeWithOffset: t.full,
       capturedBy: "AiA Operations",
       landmark: KARUNAI_PLACE,
-      gpsLat: 0,
-      gpsLng: 0,
+      gpsLat: LAT,
+      gpsLng: LNG,
       gpsAccuracyMeters: 0,
       approvedBy: "AiA Operations",
       approvedDate: "29 December 2026",
-      // No lat/lng yet: the card shows the place name only.
       trust: {
         kind: "map",
         verificationStatus: "verified",
         locationLabel: KARUNAI_PLACE,
+        lat: LAT,
+        lng: LNG,
       },
     };
   },
