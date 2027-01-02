@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: KARUNAI_MEMORIAL_HERO.description,
-    url: "/aram/karthikeyan-preethi-t5k8z3",
+    url: "/ninaivin-anjali/karthikeyan-preethi-t5k8z3",
     type: "article",
     images: [
       { url: KARUNAI_MEMORIAL_HERO.heroImageUrl, width: 1400, height: 1054 },
