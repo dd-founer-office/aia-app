@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/aram/karthikeyan-preethi-t5k8z3",
-        destination: "/ninaivin-anjali/karthikeyan-preethi-t5k8z3",
+        destination: "/ninaivin-anjali/sundaramohan-m3k7v5",
         permanent: true,
       },
     ];

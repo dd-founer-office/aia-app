@@ -23,12 +23,12 @@ const LAT = 10.958894;
 const LNG = 79.421826;
 
 export const KARUNAI_MEMORIAL_HERO = {
-  title: "A Breakfast, Offered in\nLoving Memory",
+  title: "Remembering Sundaramohan,\nWith a Warm Breakfast",
   description:
-    "Karthikeyan and Preethi, you gave 28 residents of Annai Aravindar Karunai Illam a warm breakfast in loving memory of the late Sundaramohan.",
+    "Karthikeyan and Preethi, in loving memory of the late Sundaramohan, you gave 28 residents of Annai Aravindar Karunai Illam a warm breakfast.",
   heroImageUrl: `${IMG}/p2.jpg`,
   imageObjectPosition: "50% 50%",
-  highlightWord: "Memory",
+  highlightWord: "Sundaramohan",
 };
 
 export const KARUNAI_MEMORIAL_SNAPSHOT: SnapshotContent = {
