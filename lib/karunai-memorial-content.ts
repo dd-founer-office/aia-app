@@ -23,9 +23,9 @@ const LAT = 10.958894;
 const LNG = 79.421826;
 
 export const KARUNAI_MEMORIAL_HERO = {
-  title: "In Loving Memory of\nthe Late Sundaramohan",
+  title: "In Loving Memory of\nTheivathiru Sundaramohan",
   description:
-    "Karthikeyan and Preethi, to keep the memory of the late Sundaramohan alive, you gave 28 residents of Annai Aravindar Karunai Illam a warm breakfast, served with love and remembrance.",
+    "Karthikeyan and Preethi, to keep the memory of Theivathiru Sundaramohan alive, you gave 28 residents of Annai Aravindar Karunai Illam a warm breakfast, served with love and remembrance.",
   heroImageUrl: `${IMG}/p2.jpg`,
   imageObjectPosition: "50% 50%",
   highlightWord: "Memory",

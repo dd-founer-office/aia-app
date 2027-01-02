@@ -24,7 +24,7 @@ const TITLE = KARUNAI_MEMORIAL_HERO.title.replace("\n", " ");
 // engines are asked not to list it.
 export const metadata: Metadata = {
   robots: { index: false, follow: false },
-  title: "In loving memory of the late Sundaramohan | Aram in Action",
+  title: "In loving memory of Theivathiru Sundaramohan | Aram in Action",
   description: KARUNAI_MEMORIAL_HERO.description,
   openGraph: {
     title: TITLE,
