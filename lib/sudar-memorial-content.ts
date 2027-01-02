@@ -25,7 +25,7 @@ export const SUDAR_MEMORIAL_HERO = {
   title: "In Loving Remembrance\nof Your Father",
   description:
     "Manoj, in remembrance of your father, you gave 35 residents of Sudar Matruthiranudaiyor Kapagam a warm lunch, served with love and shared together.",
-  heroImageUrl: `${IMG}/p2.jpg`,
+  heroImageUrl: `${IMG}/p1.jpg`,
   imageObjectPosition: "50% 50%",
   highlightWord: "Remembrance",
 };
@@ -85,7 +85,7 @@ const PHOTOS: {
   {
     file: "p1.jpg",
     title: "Lunch Across the Hall",
-    narrative: "Residents seated along the wall with their lunch plates before them.",
+    narrative: "Residents with folded hands beside their lunch plates.",
     at: [14, 4, 38],
   },
   {
@@ -105,6 +105,12 @@ const PHOTOS: {
     title: "Plates Laid Out",
     narrative: "Plates of lunch set out in front of the residents.",
     at: [13, 43, 21],
+  },
+  {
+    file: "p6.jpg",
+    title: "The Sudar Board",
+    narrative: "The Sudar Matruthiranudaiyor Kapagam board at the hall where lunch was served.",
+    at: [13, 40, 30],
   },
   {
     file: "p5.jpg",
