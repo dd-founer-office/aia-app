@@ -10,8 +10,8 @@ import type { TestimonialContent } from "@/components/acts/ActTestimonial";
  * Karthikeyan and Preethi, who gave it in loving memory of the late
  * Sundaramohan. Written to them ("you"); the copy keeps the programme name out
  * (only the record's Source line names it). Same home and pin as
- * lib/karunai-illam-content.ts. No blessing words yet, so the video shows
- * without a quote.
+ * lib/karunai-illam-content.ts. Video shows
+ * the residents' blessing as the quote.
  */
 export const KARUNAI_MEMORIAL_ACT_ID = "karunai-illam-memorial-020127";
 export const KARUNAI_MEMORIAL_PARTNER = "Annai Aravindar Karunai Illam";
@@ -44,13 +44,13 @@ export const KARUNAI_MEMORIAL_VIDEO: TestimonialContent = {
   videoSrc: `${IMG}/tribute.mp4`,
   posterSrc: `${IMG}/tribute-poster.jpg`,
   subtitle: "Hear from the residents who shared this breakfast.",
-  quote: "",
+  quote: "அவர்களது குடும்பம் கை கால் சுகத்துடன், சீக்கு இல்லாமல், நலமாக வாழ வேண்டும்",
   speaker: "Residents",
   organization: KARUNAI_MEMORIAL_PARTNER,
 };
 
 const ACT_DESCRIPTION =
-  "In loving memory of the late Sundaramohan: a warm breakfast of idli, sevai and sambar, served with care and shared together.";
+  "In loving memory of the late Sundaramohan: a warm breakfast of idli, pongal, sevai and kesari, served with care and shared together.";
 export const KARUNAI_MEMORIAL_ACT: ActContent = {
   heading: "Where Your Remembrance Became Breakfast",
   moments: [
@@ -91,13 +91,13 @@ const PHOTOS: {
   {
     file: "p3.jpg",
     title: "Breakfast on the Plate",
-    narrative: "Idli, sevai, upma, sambar, chutney and kesari, served.",
+    narrative: "Idli, pongal, sevai and kesari, with sambar and chutney, served.",
     at: [8, 31, 47],
   },
   {
     file: "p1.jpg",
     title: "Breakfast Ready to Serve",
-    narrative: "Idli, sevai, upma, kesari, sambar and chutney, ready to serve.",
+    narrative: "Idli, pongal, sevai and kesari, with sambar and chutney, ready to serve.",
     at: [8, 24, 16],
   },
 ];
