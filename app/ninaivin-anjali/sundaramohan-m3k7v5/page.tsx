@@ -24,12 +24,12 @@ const TITLE = KARUNAI_MEMORIAL_HERO.title.replace("\n", " ");
 // engines are asked not to list it.
 export const metadata: Metadata = {
   robots: { index: false, follow: false },
-  title: "A breakfast in loving memory | Aram in Action",
+  title: "In loving memory of Theivathiru Sundaramohan | Aram in Action",
   description: KARUNAI_MEMORIAL_HERO.description,
   openGraph: {
     title: TITLE,
     description: KARUNAI_MEMORIAL_HERO.description,
-    url: "/aram/karthikeyan-preethi-t5k8z3",
+    url: "/ninaivin-anjali/sundaramohan-m3k7v5",
     type: "article",
     images: [
       { url: KARUNAI_MEMORIAL_HERO.heroImageUrl, width: 1400, height: 1054 },
