@@ -50,7 +50,7 @@ export const KARUNAI_MEMORIAL_VIDEO: TestimonialContent = {
 };
 
 const ACT_DESCRIPTION =
-  "In loving memory of the late Sundaramohan: a warm breakfast of idli, pongal, sevai and kesari, served with care and shared together.";
+  "In loving memory of Theivathiru Sundaramohan: a warm breakfast of idli, pongal, sevai and kesari, served with care and shared together.";
 export const KARUNAI_MEMORIAL_ACT: ActContent = {
   heading: "Where Your Remembrance Became Breakfast",
   moments: [
