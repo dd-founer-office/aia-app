@@ -296,7 +296,7 @@ export default function SplashScreen() {
   const heritage = /^\/heritage-gifting(\/|$)/.test(pathname);
   // Monthly Aram (the cause selection page) uses the same mint splash.
   const share =
-    /^\/(share|vaazhga-vaazhthudan|aram)\//.test(pathname) ||
+    /^\/(share|vaazhga-vaazhthudan|aram|ninaivin-anjali)\//.test(pathname) ||
     /^\/monthly-aram\/?$/.test(pathname);
   const [phase, setPhase] = useState<Phase>(share ? "expanded" : "compact");
   // Defaults to true so the splash is present in the server-rendered
