@@ -150,7 +150,7 @@ export const KARUNAI_MEMORIAL_EVIDENCE: EvidenceTraceItem[] = PHOTOS.map(
 export const KARUNAI_MEMORIAL_IMPACT_RECORD: ContributionImpactRecordData = {
   contribution: {
     dataLabel: "Source",
-    dataValue: "Monthly Aram",
+    dataValue: "Ninaivin Anjali",
     recordId: "DD-C-00412",
   },
   allocation: {
